@@ -9,8 +9,8 @@ Atualmente cursando **Sistemas de Informação** | Estudante e praticante de **C
 ### Sobre mim e meus interesses
 
 - **Sistemas Operacionais:** Entusiasta e estudante de ambientes Unix-like, explorando a fundo a arquitetura e o funcionamento de distribuições **Linux**, **FreeBSD** e **OpenBSD**.
-- **Pesquisa e Engenharia Reversa:** Gosto de entender como as coisas funcionam "por baixo do capô", realizando **jailbreak ético** em consoles e sistemas para estudo de vulnerabilidades e arquitetura de hardware e software.
-- **Mentalidade:** *Gosto de observar o que passa despercebido.* Acredito que os detalhes ocultos guardam as respostas mais importantes, tanto na análise de sistemas quanto na segurança da informação.
+- **Pesquisa e Engenharia Reversa:** Curto **jailbreak ético** em consoles e sistemas para estudo de vulnerabilidades e arquitetura de hardware e software.
+- **Cibersegurança:** Focado no estudo prático de defesa e ataque, análise de riscos e proteção de ambientes, sempre atento aos detalhes que costumam passar despercebidos para identificar falhas e fortalecer sistemas
 
 ---
 
@@ -24,5 +24,5 @@ Atualmente cursando **Sistemas de Informação** | Estudante e praticante de **C
 
 ### Contato & Links
 
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **LinkedIn:** [[https://linkedin.com](https://linkedin.com)](https://www.linkedin.com/in/archribe/)
 - **Portfólio:** [archribe.github.io](https://github.io)
