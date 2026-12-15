@@ -1,4 +1,4 @@
-# Bruno Ribeiro Velloso da Silva
+
 
 **Estudante de Sistemas de Informação | Cibersegurança | Linux & BSD**
 
