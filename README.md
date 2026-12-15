@@ -1,23 +1,19 @@
 
 <div align="left">
   <a href="https://www.linkedin.com/in/archribe/" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
   </a>
   <a href="https://github.io" target="_blank">
-    <img src="https://shields.io" alt="Portfólio" />
   </a>
-  <img src="https://shields.io" alt="Seguidores" />
-  <img src="https://shields.io" alt="Estrelas" />
 </div>
 
 <br>
 
-🎓 Atualmente cursando **Sistemas de Informação** na **Universidade Veiga de Almeida (UVA)**.  
-🛡️ Estudante e praticante de **Cibersegurança**, focado em construir uma carreira sólida na área de segurança ofensiva e defensiva.
+ Atualmente cursando **Sistemas de Informação** na **Universidade Veiga de Almeida (UVA)**.  
+ Estudante e praticante de **Cibersegurança**, focado em construir uma carreira sólida na área de segurança da informação.
 
 ---
 
-### 🔍 Sobre mim e meus interesses
+###  Sobre mim e meus interesses
 
 - **Sistemas Operacionais:** Entusiasta e estudante de ambientes Unix-like, explorando a fundo a arquitetura e o funcionamento de distribuições **Linux**, **FreeBSD** e **OpenBSD**.
 - **Pesquisa e Engenharia Reversa:** Gosto de entender como as coisas funcionam "por baixo do capô", realizando **jailbreak ético** em consoles e sistemas para estudo de vulnerabilidades e arquitetura de hardware/software.
@@ -25,7 +21,7 @@
 
 ---
 
-### 🛠️ Sistemas & Áreas de Foco
+###  Sistemas & Áreas de Foco
 
 <div align="left">
   <img src="https://shields.io" alt="Linux" />
