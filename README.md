@@ -1,44 +1,28 @@
+# Bruno Ribeiro Velloso da Silva
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/archribe/" target="_blank">
-  </a>
-  <a href="https://github.io" target="_blank">
-  </a>
-</div>
+**Estudante de Sistemas de Informação | Cibersegurança | Linux & BSD**
 
-<br>
-
- Atualmente cursando **Sistemas de Informação** na **Universidade Veiga de Almeida (UVA)**.  
- Estudante e praticante de **Cibersegurança**, focado em construir uma carreira sólida na área de segurança da informação.
+Atualmente cursando **Sistemas de Informação** | Estudante e praticante de **Cibersegurança**, focado em construir uma carreira sólida na área de segurança ofensiva e defensiva.
 
 ---
 
-###  Sobre mim e meus interesses
+### Sobre mim e meus interesses
 
 - **Sistemas Operacionais:** Entusiasta e estudante de ambientes Unix-like, explorando a fundo a arquitetura e o funcionamento de distribuições **Linux**, **FreeBSD** e **OpenBSD**.
-- **Pesquisa e Engenharia Reversa:** Gosto de entender como as coisas funcionam "por baixo do capô", realizando **jailbreak ético** em consoles e sistemas para estudo de vulnerabilidades e arquitetura de hardware/software.
+- **Pesquisa e Engenharia Reversa:** Gosto de entender como as coisas funcionam "por baixo do capô", realizando **jailbreak ético** em consoles e sistemas para estudo de vulnerabilidades e arquitetura de hardware e software.
 - **Mentalidade:** *Gosto de observar o que passa despercebido.* Acredito que os detalhes ocultos guardam as respostas mais importantes, tanto na análise de sistemas quanto na segurança da informação.
 
 ---
 
-###  Sistemas & Áreas de Foco
-
-<div align="left">
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="FreeBSD" />
-  <img src="https://shields.io" alt="OpenBSD" />
-  <img src="https://shields.io" alt="Cybersecurity" />
-</div>
+### Áreas de Estudo & Foco
 
 - Segurança da Informação (Cybersecurity)
-- Administração e Hardening de Sistemas (Linux / BSD)
-- Análise de Sistemas e Exploração Ética (Jailbreak / Pesquisa)
+- Administração e Hardening de Sistemas (Linux / FreeBSD / OpenBSD)
+- Análise de Sistemas e Exploração Ética (Jailbreak / Pesquisa de Vulnerabilidades)
 
 ---
 
-### 📊 Estatísticas no GitHub
+### Contato & Links
 
-<div align="left">
-  <img height="160em" src="https://vercel.app" alt="Estatísticas do GitHub" />
-  <img height="160em" src="https://vercel.app" alt="Linguagens mais usadas" />
-</div>
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **Portfólio:** [archribe.github.io](https://github.io)
