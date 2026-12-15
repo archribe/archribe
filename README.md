@@ -24,5 +24,5 @@ Atualmente cursando **Sistemas de Informação** | Estudante e praticante de **C
 
 ### Contato & Links
 
-- **LinkedIn:** [[https://linkedin.com](https://linkedin.com)](https://www.linkedin.com/in/archribe/)
+- **LinkedIn:**  (https://www.linkedin.com/in/archribe/)
 - **Portfólio:** [archribe.github.io](https://github.io)
